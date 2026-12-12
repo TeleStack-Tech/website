@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   title: 'Solutions by Industry',
   description:
     'Industry-specific software, mobile, embedded IoT, and VoIP systems for Telecom PBX resellers, Healthcare, Hospitality, Logistics, Manufacturing, and Retail.',
+  alternates: {
+    canonical: '/industries',
+  },
 };
 
 const ICON_MAP: Record<string, typeof Radio> = {

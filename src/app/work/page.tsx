@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'Work & Case Studies',
   description:
     'Selected engineering deployments by TeleStack Technologies across Android Mobile, Android TV, VoIP/SIP softphones, and Next.js provisioning tooling.',
+  alternates: {
+    canonical: '/work',
+  },
 };
 
 const CASE_STUDIES = [

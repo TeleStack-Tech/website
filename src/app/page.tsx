@@ -11,9 +11,62 @@ import ProcessTimeline from '@/components/ProcessTimeline';
 import FaqAccordion from '@/components/FaqAccordion';
 import ProjectEstimator from '@/components/ProjectEstimator';
 
+const FAQ_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: [
+    {
+      '@type': 'Question',
+      name: 'Do we receive full source code and Play Store / App Store ownership?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. For custom builds and enterprise white-label buyouts, we deliver complete Git repositories, signed release keys, and publish directly under your Google Play Console and Apple Developer accounts.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How fast can you rebrand and deliver the White-Label SIP Softphone?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'We deliver an initial 24-hour branded trial APK tailored with your logo, brand colors, and locked PBX server domain within 24-48 hours, with full production builds following shortly after your verification.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Which IP-PBX platforms work with TeleStack softphones?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Standard SIP RFC-3261 platforms including Asterisk, FreePBX, Issabel, VitalPBX, Grandstream UCM, Yeastar, FusionPBX / FreeSWITCH, and Kamailio over UDP, TCP, or encrypted TLS + SRTP.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'Can you build hardware-to-cloud products combining Embedded IoT and Mobile/Web?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'Yes. We regularly pair ESP32/STM32 or Embedded Linux hardware (BLE, MQTT, UART, audio DSPs) with companion Android, iOS, and Next.js operator dashboards under one unified architecture.',
+      },
+    },
+    {
+      '@type': 'Question',
+      name: 'How do billing, GST invoicing, and international US/EU contracts work?',
+      acceptedAnswer: {
+        '@type': 'Answer',
+        text: 'TeleStack Technologies is a registered Indian MSME (UDYAM-TN-16-0026610). We work with both Indian enterprises and international US/EU/APAC partners via milestone-based or retainer agreements.',
+      },
+    },
+  ],
+};
+
 export default function HomePage() {
   return (
     <div className="relative overflow-hidden">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(FAQ_SCHEMA),
+        }}
+      />
       {/* Clean Corporate Engineering Hero */}
       <HeroSection />
 

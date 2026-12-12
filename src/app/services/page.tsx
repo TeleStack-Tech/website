@@ -19,6 +19,9 @@ export const metadata: Metadata = {
   title: 'Engineering Services',
   description:
     'Full-stack product engineering across Flutter, KMP, Native Android & iOS, GCP/AWS/Azure/Cloudflare, Firebase/Supabase/Appwrite, Chatwoot, CRM/CMS, AI/WhatsApp/Telegram bots, Real-Time systems & Embedded IoT.',
+  alternates: {
+    canonical: '/services',
+  },
 };
 
 const PRACTICE_AREAS = [

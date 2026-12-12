@@ -6,6 +6,9 @@ export const metadata: Metadata = {
   title: 'About TeleStack Technologies',
   description:
     'Learn about TeleStack Technologies (MSME UDYAM-TN-16-0026610) — a full-stack mobile, web, embedded, and VoIP engineering studio in Tamil Nadu, India.',
+  alternates: {
+    canonical: '/about',
+  },
 };
 
 const PRINCIPLES = [

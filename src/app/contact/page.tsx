@@ -6,7 +6,10 @@ import { buildWhatsAppUrl } from '@/lib/siteConfig';
 export const metadata: Metadata = {
   title: 'Contact & Project Scope',
   description:
-    'Contact TeleStack Technologies to scope your Android, iOS, Web SaaS, Embedded IoT, or White-Label SIP Softphone project.',
+    'Contact TeleStack Technologies to scope your Android, iOS, Flutter/KMP, Web SaaS, Cloud/BaaS, AI Bot, Embedded IoT, or White-Label SIP Softphone project.',
+  alternates: {
+    canonical: '/contact',
+  },
 };
 
 export default function ContactPage() {

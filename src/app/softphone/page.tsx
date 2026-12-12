@@ -17,6 +17,24 @@ export const metadata: Metadata = {
   title: 'White-Label SIP Softphone',
   description:
     'Launch your own branded Android & iOS SIP softphone for Asterisk, FreePBX, Grandstream & Yeastar with 2-second QR provisioning and zero per-seat fees.',
+  alternates: {
+    canonical: '/softphone',
+  },
+};
+
+const SOFTWARE_SCHEMA = {
+  '@context': 'https://schema.org',
+  '@type': 'SoftwareApplication',
+  name: 'TeleStack White-Label SIP Softphone',
+  operatingSystem: 'Android, Android TV, iOS',
+  applicationCategory: 'BusinessApplication',
+  description:
+    'White-label VoIP SIP softphone for Asterisk, FreePBX, Grandstream, and Yeastar IP-PBX providers featuring 2-second QR provisioning, domain locking, and live BLF presence.',
+  provider: {
+    '@type': 'Organization',
+    name: 'TeleStack Technologies',
+    url: 'https://telestacktech.com',
+  },
 };
 
 const COMPARISON_ROWS = [
@@ -82,6 +100,12 @@ export default function SoftphonePage() {
 
   return (
     <div className="bg-tech-grid py-14 sm:py-20">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify(SOFTWARE_SCHEMA),
+        }}
+      />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Hero Header */}
         <div className="max-w-3xl">
