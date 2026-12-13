@@ -15,7 +15,7 @@ const CASE_STUDIES = [
   {
     id: 'whitelabel-sip',
     tag: 'VoIP & Android Softphone',
-    title: 'White-Label SIP Client for IP-PBX Resellers (UV Voice & Redax)',
+    title: 'White-Label SIP Softphone for IP-PBX Resellers',
     problem:
       'PBX dealers were losing brand visibility and spending 15+ minutes walking each employee through manual SIP IP/port setup on generic third-party apps.',
     architecture:

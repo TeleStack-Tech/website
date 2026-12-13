@@ -25,7 +25,7 @@ interface PaletteOption {
 
 const PALETTES: PaletteOption[] = [
   { name: 'TeleStack Blue', primary: '#0284C7', accent: '#38BDF8' },
-  { name: 'Redax Crimson', primary: '#DC2626', accent: '#F87171' },
+  { name: 'Crimson Red', primary: '#DC2626', accent: '#F87171' },
   { name: 'Emerald Ops', primary: '#059669', accent: '#34D399' },
   { name: 'Enterprise Indigo', primary: '#4F46E5', accent: '#818CF8' },
 ];

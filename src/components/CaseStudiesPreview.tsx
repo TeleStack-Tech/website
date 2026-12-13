@@ -7,7 +7,7 @@ import { ArrowUpRight, Radio, Tv, QrCode } from 'lucide-react';
 const FEATURED_WORK = [
   {
     category: 'Telecom · White-Label Mobile',
-    title: 'White-Label SIP Softphone (UV Voice & Redax)',
+    title: 'White-Label SIP Softphone for IP-PBX Dealers',
     summary:
       'Branded Android softphone built over Linphone SDK for IP-PBX dealers: locked PBX domain, 2-second QR provisioning, live BLF presence, and HMAC time-locked licensing.',
     outcome: 'Replaces Zoiper per-seat licensing',
