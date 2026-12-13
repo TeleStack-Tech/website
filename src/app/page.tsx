@@ -6,6 +6,7 @@ import TechMarquee from '@/components/TechMarquee';
 import IndustrySolutionsSection from '@/components/IndustrySolutionsSection';
 import CapabilityCards from '@/components/CapabilityCards';
 import WhiteLabelPreview from '@/components/WhiteLabelPreview';
+import SoftphoneCostCompare from '@/components/SoftphoneCostCompare';
 import CaseStudiesPreview from '@/components/CaseStudiesPreview';
 import ProcessTimeline from '@/components/ProcessTimeline';
 import FaqAccordion from '@/components/FaqAccordion';
@@ -152,6 +153,7 @@ export default function HomePage() {
           </div>
 
           <WhiteLabelPreview />
+          <SoftphoneCostCompare />
         </div>
       </section>
 

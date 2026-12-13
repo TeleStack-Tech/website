@@ -11,6 +11,7 @@ import {
   Smartphone,
 } from 'lucide-react';
 import WhiteLabelPreview from '@/components/WhiteLabelPreview';
+import SoftphoneCostCompare from '@/components/SoftphoneCostCompare';
 import { buildWhatsAppUrl } from '@/lib/siteConfig';
 
 export const metadata: Metadata = {
@@ -176,6 +177,9 @@ export default function SoftphonePage() {
         <div className="mt-16 rounded-3xl border border-slate-200 bg-slate-50/80 p-6 sm:p-10 dark:border-slate-800 dark:bg-[#090F1E]">
           <WhiteLabelPreview />
         </div>
+
+        {/* Interactive Cost & Ownership Comparison */}
+        <SoftphoneCostCompare />
 
         {/* Comparison Table */}
         <div className="mt-16">
